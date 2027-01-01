@@ -5,6 +5,7 @@ I don't stick to one kind of project. I follow the problem and learn what it nee
 
 ### Try something I made
 - ⚔️ **[Hollowsun](https://shivamdua04.github.io/Hollowsun/)**: a sword-fighting game that runs in your browser
+- 📸 **[pngbug](https://shivamdua04.github.io/pngbug/)**: bug reports that are just a screenshot, for any web page
 - 🔍 **[git-uncounted](https://github.com/ShivamDua04/git-uncounted)**: finds the commits GitHub leaves off your graph
 - 💻 **MacNotch**: makes the MacBook notch useful *(coming soon)*
 
